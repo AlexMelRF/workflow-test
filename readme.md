@@ -1,0 +1,1 @@
+[![say-hello](https://github.com/AlexMelRF/workflow-test/actions/workflows/say-hello.yml/badge.svg)](https://github.com/AlexMelRF/workflow-test/actions/workflows/say-hello.yml)
